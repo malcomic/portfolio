@@ -4,7 +4,7 @@ Get your portfolio running in 5 minutes!
 
 ## Prerequisites
 
-- Node.js 18+ installed
+- Node.js 18+ installeds
 - PostgreSQL database (local or cloud)
 
 ## 1. Install Dependencies
